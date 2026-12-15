@@ -27,23 +27,20 @@ ASSETS = ROOT / "assets"
 LOOP = 12  # seconds
 
 THEMES = {
+    # GitHub's own colour palette (light / dark default)
     "light": {
-        "bg": "#FBF3EC", "card": "#FFF9F3", "border": "#EAD3CC",
-        "text": "#1E0B0C", "muted": "#7A5E5A", "accent": "#C1271F",
-        "empty": "#F1E2DD",
-        "scale": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
-        "portrait": ["#F6E7E1", "#F9D9D2", "#F7C6BF", "#F08A80",
-                     "#E8544A", "#C1271F", "#8F0E13"],
-        "tile": "#FFF3EA",
+        "bg": "#FFFFFF", "card": "#FFFFFF", "border": "#D0D7DE",
+        "text": "#1F2328", "muted": "#656D76", "accent": "#0969DA",
+        "empty": "#EBEDF0",
+        "scale": ["#EBEDF0", "#9BE9A8", "#40C463", "#30A14E", "#216E39"],
+        "tile": "#F6F8FA",
     },
     "dark": {
-        "bg": "#140A0B", "card": "#1C0E10", "border": "#2E1A1C",
-        "text": "#FBF3EC", "muted": "#A98F8B", "accent": "#FF5A5E",
-        "empty": "#24100F",
-        "scale": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
-        "portrait": ["#24100F", "#FFC9BC", "#FFA08F", "#FF6B5E",
-                     "#E1141A", "#B91C22", "#7A141A"],
-        "tile": "#241214",
+        "bg": "#0D1117", "card": "#0D1117", "border": "#30363D",
+        "text": "#E6EDF3", "muted": "#7D8590", "accent": "#2F81F7",
+        "empty": "#161B22",
+        "scale": ["#161B22", "#0E4429", "#006D32", "#26A641", "#39D353"],
+        "tile": "#161B22",
     },
 }
 
@@ -642,9 +639,9 @@ def render(cfg, data):
     (ROOT / "README.md").write_text(readme, encoding="utf-8")
     # local preview (gitignored)
     rows = "".join(
-        f'<h3>{name}</h3><div style="background:#140A0B;padding:12px">'
+        f'<h3>{name}</h3><div style="background:#0D1117;padding:12px">'
         f'<img src="assets/{name}-dark.svg" style="width:100%"></div>'
-        f'<div style="background:#FBF3EC;padding:12px">'
+        f'<div style="background:#FFFFFF;padding:12px">'
         f'<img src="assets/{name}-light.svg" style="width:100%"></div>'
         for name in cards)
     (ROOT / "preview.html").write_text(
