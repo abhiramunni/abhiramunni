@@ -1,0 +1,137 @@
+{
+ "about": [
+  {
+   "date": "now",
+   "hash": "a1b2c3d",
+   "head": true,
+   "message": "feat: Meat Aura client apps — Flutter + Cloudflare Workers/D1"
+  },
+  {
+   "date": "2026",
+   "hash": "e4f5a6b",
+   "message": "chore: Cloud & DevOps training at B-Soft, Bengaluru (CCNA studying)"
+  },
+  {
+   "date": "2025-26",
+   "hash": "c7d8e9f",
+   "message": "feat: full-stack intern at Sandf Technologies — shipped 4-7 web pages"
+  },
+  {
+   "date": "2025-26",
+   "hash": "b0a1c2d",
+   "message": "feat: daily app pipeline — 3 small web apps a day, live on GitHub Pages"
+  },
+  {
+   "date": "2021",
+   "hash": "d3e4f5a",
+   "message": "init: B.Tech Information Technology, Amal Jyothi College (2021-2025)"
+  }
+ ],
+ "display_name": "ABHIRAM",
+ "links": [
+  {
+   "glyph": "www",
+   "name": "Portfolio",
+   "sub": "abhiramunni.github.io",
+   "url": "https://abhiramunni.github.io/"
+  },
+  {
+   "glyph": "in",
+   "name": "LinkedIn",
+   "sub": "in/abhiram-unni",
+   "url": "https://www.linkedin.com/in/abhiram-unni"
+  },
+  {
+   "glyph": "gh",
+   "name": "GitHub alt",
+   "sub": "@abhiramunni451-png",
+   "url": "https://github.com/abhiramunni451-png"
+  },
+  {
+   "glyph": "@",
+   "name": "Email",
+   "sub": "abhiramunni451@gmail.com",
+   "url": "mailto:abhiramunni451@gmail.com"
+  }
+ ],
+ "location": "Bengaluru / Kozhikode, India",
+ "projects": [
+  {
+   "desc": "Gallery-wall planner: frames to scale, print sharpness, exact nail positions.",
+   "live": "https://abhiramunni.github.io/framekit/",
+   "name": "FrameKit",
+   "repo": "framekit"
+  },
+  {
+   "desc": "Blood-donation eligibility wizard, compatibility check and donation diary.",
+   "live": "https://abhiramunni.github.io/donorkit/",
+   "name": "DonorKit",
+   "repo": "donorkit"
+  },
+  {
+   "desc": "Perfect chai every cup: brew calculator, simmer timer, cost tracker.",
+   "live": "https://abhiramunni.github.io/chaikit/",
+   "name": "ChaiKit",
+   "repo": "chaikit"
+  },
+  {
+   "desc": "Responsive food-ordering website with menu, cart and checkout flow.",
+   "live": "",
+   "name": "Rasam",
+   "repo": "Rasam"
+  }
+ ],
+ "stack": [
+  {
+   "color": "#E8B90F",
+   "glyph": "JS",
+   "name": "JavaScript",
+   "sub": "web apps + Workers"
+  },
+  {
+   "color": "#02569B",
+   "glyph": "Fl",
+   "name": "Dart / Flutter",
+   "sub": "Android apps"
+  },
+  {
+   "color": "#777BB4",
+   "glyph": "php",
+   "name": "PHP",
+   "sub": "server-side web"
+  },
+  {
+   "color": "#3572A5",
+   "glyph": "Py",
+   "name": "Python",
+   "sub": "scripts + ML basics"
+  },
+  {
+   "color": "#E34C26",
+   "glyph": "</>",
+   "name": "HTML / CSS",
+   "sub": "interfaces"
+  },
+  {
+   "color": "#00758F",
+   "glyph": "DB",
+   "name": "MySQL / SQL",
+   "sub": "databases"
+  },
+  {
+   "color": "#F05032",
+   "glyph": "git",
+   "name": "Git / GitHub",
+   "sub": "daily commits"
+  },
+  {
+   "color": "#F38020",
+   "glyph": "CF",
+   "name": "Cloudflare",
+   "sub": "Workers + D1"
+  }
+ ],
+ "status": "building web apps + learning cloud & DevOps",
+ "tagline": "Full-Stack Web Developer",
+ "username": "abhiramunni"
+}
